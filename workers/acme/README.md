@@ -9,16 +9,6 @@ weighted pool of intermediate CAs. Supported validation methods:
 The ACME directory is served at `/directory` (for production:
 `https://acme.cfms-pki.crpteam.club/directory`).
 
-The root `/` serves an English HTML service overview, independently of D1.
-Simplified Chinese versions are available at `/zh-cn/`, `/zh-cn/terms` and
-`/zh-cn/privacy`. The globe link switches the current page's language; all
-website links preserve it. English remains the default, without browser
-scripts, language detection, cookies or preference storage.
-Use `/directory`, rather than the homepage, as your ACME client's server URL.
-Webpages use native Workers Assets handling for GET, HEAD, unsupported methods,
-redirects, caching and conditional requests. They do not receive the ACME API's
-Link, CORS or nonce headers, or a custom five-minute cache policy.
-
 Page shells and optional static assets live in `public/`. Shared navigation,
 CSS and English/Chinese content live in `../../src/cfms_pki/templates/web/`,
 which is also packaged with the Python CRL site generator. Run website builds
